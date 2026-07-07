@@ -1,10 +1,11 @@
-# Suryoday Solar — Website
+# Dhakad Solar — Website
 
-A 5-page marketing site for Suryoday Solar, an Indian rooftop & commercial
-solar EPC company: Home, About, Services, Projects and Enquiry/Contact.
-Built with Next.js (App Router) and Tailwind CSS, with a recurring
-sun-arc-and-rays visual motif used across the logo, hero, page headers and
-section accents.
+A 5-page marketing site for Dhakad Solar, an Indore-based rooftop &
+commercial solar EPC company: Home, About, Services, Projects and
+Enquiry/Contact. Built with Next.js (App Router), Tailwind CSS and
+framer-motion, with a recurring sun-arc-and-rays visual motif used across
+the logo, hero, page headers and section accents, plus an animated intro
+splash on first visit.
 
 ## Getting started
 
@@ -52,6 +53,8 @@ All business details live in one file: [`src/lib/config.ts`](src/lib/config.ts).
 - **Next.js 16** (App Router, TypeScript)
 - **Tailwind CSS v4** — theme tokens (colors, fonts) defined in
   `src/app/globals.css`
+- **framer-motion** — intro splash, scroll-reveal animations, animated stat
+  counters (`src/components/motion/`)
 - No backend/database — the enquiry form calls the Web3Forms API directly
   from the browser.
 
@@ -63,6 +66,7 @@ src/
   components/
     layout/             # Header, Footer, WhatsApp floating button
     motifs/             # SunMark (logo), SunArc (hero/divider graphic), WhatsAppIcon
+    motion/              # IntroSplash, Reveal/RevealGroup, AnimatedCounter
     ui/                 # Button, Container, PageHeader, SectionKicker
     home/                # Home page sections
     projects/            # Project card + filterable grid
